@@ -1,0 +1,139 @@
+body {
+    font-size: 20px;         
+    padding: 30px; 
+    background-image: url('descarga.jpg');
+    background-size: cover;
+    font-family: Arial, sans-serif;
+}
+
+div a {
+    background:  rgb(2, 146, 146);
+    color: #e78de1;
+}
+div {
+    font-size: 20px;
+}
+
+
+table, th, td {
+    border: 3px solid slateblue;
+    border-collapse: collapse;
+    width: 50%;
+}
+
+th, td {
+    border: 2px solid #8846a1;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    font-weight: bold;
+    text-align: left;
+}
+
+nav {
+    background-color: slateblue;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(255, 255, 255);
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+form {
+    width: 25%;
+    border: 1px solid #ccc; 
+    margin: 20px;
+    padding: 20px;
+}
+
+label {
+    font-size: 12px;
+    display: block;
+    width: 100px;
+}
+
+input, textarea {
+    margin-bottom: 20px;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 2px solid #9143ad;
+}
+
+input:focus, textarea:focus {
+    border: 3px solid #2d528a;
+}
+
+input[type="submit"] {
+    margin-bottom: 0;
+    background: rgba(92, 36, 114, 0.904);
+    color: #c795ffe8;
+    border: none;
+    cursor: pointer;
+}
+
+div a[href*="youtube.com"] {
+    font-size: 30px; 
+    display: inline-block;
+    margin-bottom: 50px;
+    text-decoration: none;
+    color:  #8846a1;
+    font-weight: bold;
+}
+
+div a[href*="youtube.com"]:hover {
+    color:#0ea0a0 ;
+}
+
+div p {
+    background: #f0d3e9;
+}
+ul{
+    font-size: 20px;
+}
+
+p {
+    font-size: 20px;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    }
+    .form-container {
+      max-width: 500px;
+      margin: 3rem auto;
+      background: #7f7eb8;
+      padding: 2rem;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,.15);
+    }
+    .form-label {
+      font-weight: 600;
+      color: #004d40;
+    }
+    .btn-aceptar {
+      background-color: #00796b;
+      border: none;
+      color: white;
+      font-weight: bold;
+      transition: background-color .3s ease;
+    }
+    .btn-aceptar:hover {
+      background-color: #004d40;
+    }
+    .icon-input i {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #00796b;
+    }
+    .icon-input input {
+      padding-left: 2.8rem;
+    }

@@ -1,0 +1,97 @@
+body {
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #ffe6f7;
+    padding: 20px;
+}
+
+nav {
+    background-color: slateblue;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.tabla-container {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+table {
+    border-collapse: collapse;
+    width: 50%;
+    font-family: Arial, sans-serif;
+}
+
+th, td {
+    border: 2px solid #8846a1;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #f0e6f5;
+    font-weight: bold;
+}
+
+.link-youtube {
+    margin-bottom: 50px;
+}
+
+.link-youtube a {
+    font-size: 30px;
+    text-decoration: none;
+    color: #8846a1;
+    font-weight: bold;
+}
+
+form {
+    width: 25%;
+    border: 1px solid #ccc; 
+    margin: 20px;
+    padding: 20px;
+}
+
+label {
+    font-size: 12px;
+    display: block;
+    width: 100px;
+}
+
+input, textarea {
+    margin-bottom: 20px;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 2px solid #9143ad;
+}
+
+input:focus, textarea:focus {
+    border: 3px solid #2d528a;
+}
+
+input[type="submit"] {
+    margin-bottom: 0;
+    background: rgba(17, 4, 14, 0.904);
+    color: #ffffffe8;
+    border: none;
+    cursor: pointer;
+}
+
+h1 {
+    background: #4e4199;
+    margin-bottom: 30px;
+    display: inline-block;
+    font-weight: bold;
+}
+.contenido {
+  margin-top: 2rem;   /* espacio extra entre menú y título */
+  padding: 0 1rem;    /* opcional: algo de margen lateral */
+}
+

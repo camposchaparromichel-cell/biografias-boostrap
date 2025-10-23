@@ -1,0 +1,83 @@
+body {
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #c7daf7;
+    padding: 20px;
+}
+
+nav {
+    background-color: slateblue;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 8px;
+}
+
+form {
+    width: 25%;
+    border: 1px solid #b1a9a9; 
+    margin: 20px;
+    padding: 20px;
+}
+
+label {
+    font-size: 12px;
+    display: block;
+    width: 100px;
+}
+
+input, textarea {
+    margin-bottom: 20px;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 2px solid #43a1ad;
+}
+
+input:focus, textarea:focus {
+    border: 3px solid #2d528a;
+}
+
+input[type="submit"] {
+    margin-bottom: 0;
+    background: rgba(76, 129, 40, 0.904);
+    color: #a9ee97;
+    border: none;
+    cursor: pointer;
+}
+
+div a[href*="youtube.com"] {
+    font-size: 20px; 
+    display: inline-block;
+    margin-bottom: 30px;
+    text-decoration: none;
+    color:  #5860d1;
+    font-weight: bold;
+}
+
+div a[href*="youtube.com"]:hover {
+    color:#3fbe18 ;
+}
+
+h1,h2,h3 {
+    background: #a0e0b5;
+    margin-bottom: 30px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.contenido {
+  margin-top: 2rem;   /* espacio extra entre menú y título */
+  padding: 0 1rem;    /* opcional: algo de margen lateral */
+}

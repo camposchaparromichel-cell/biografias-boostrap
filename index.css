@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    text-align: center;
+    padding: 50px;
+}
+
+h1 {
+    color: slateblue;
+}
+
+.menu {
+    margin-top: 30px;
+}
+
+.menu a {
+    display: inline-block;
+    margin: 10px 20px;
+    padding: 15px 25px;
+    background-color: slateblue;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.menu a:hover {
+    background-color: #6a5acd;
+}
